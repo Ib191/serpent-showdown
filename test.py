@@ -7,7 +7,6 @@ flowchart LR
         S1 --> G2
         S1 --> G1
     end
-
     subgraph APP["2 · JAVA APP builds the key"]
         U(["👤 <b>Person Z</b><br/>opens the report"])
         L["<b>Find the right</b><br/>Report → 1235"]
